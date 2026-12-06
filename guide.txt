@@ -1,0 +1,49 @@
+How to setup!
+
+Thanks for purchasing ❤
+
+First, prepare your Logo in a .png and .ico format (if you only have a png, search for a png to ico converter on the internet).
+
+Now, lets start with replacing the logos.
+
+Your .png logo goes into the public folder.
+
+Delete the old icon.png, put your icon in there and name it to icon.png
+
+Now, with your .ico go into the src-tauri folder. go to the icons folder, and delete the icon.ico file there. Put your .ico file, and make sure its called `icon.ico`.
+
+Head over to the src folder. Open it, open the util folder inside, and open the Config.ts file.
+
+export const Config: Config = {
+  NAME: "App",
+  VERSION: "1.0.0",
+  BACKEND_URL: "http://127.0.0.1:3551",
+  CURRENT_SEASON: 8,
+  CURRENT_VERSION: "8.51",
+  ALLOW_ALL_VERSIONS: false, // for importing it wont let u launch
+  DISCORD_LINK: "",
+  LEADERBOARD_ENABLED: false, // if ur not using reload set this to false unless u have the fortnite leaderboard setup
+  LAUNCH_OPTIONS: {
+    REDIRECT_DOWNLOAD:
+      "",
+    DOWNLOAD_PAKS: false,
+    PAK_LINKS: [
+      ""
+    ],
+    DOWNLOAD_EXTRA_DLLS: false,
+    DLL_LINKS: [
+      "",
+    ],
+
+    BUBBLE_BUILDS: [
+      "",
+    ],
+
+    EDIT_ON_RELEASE_DLL:
+      "",
+    RESET_ON_RELEASE_DLL:
+      "",
+  },
+};
+
+It should look something like that. In most cases, this will be filled in for you. If not, ask Abstract to do it!
